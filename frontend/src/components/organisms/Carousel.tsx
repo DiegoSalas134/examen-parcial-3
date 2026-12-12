@@ -2,13 +2,14 @@ import { Button } from '../atoms/Button'
 
 interface CarouselSlide {
   id: number
-  imageUrl: string
+  imageUrl?: string
   title: string
+  description?: string
 }
 
 interface CarouselProps {
   slides: CarouselSlide[]
-  onSelect: (id: number) => void
+  onSelect?: (id: number) => void
 }
 
 export function Carousel({ slides, onSelect }: CarouselProps) {

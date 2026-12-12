@@ -7,6 +7,7 @@ import { Header } from './components/organisms/Header'
 import { ProductContainer } from './features/products/components/ProductContainer'
 import { getProducts } from './features/products/services/products.service'
 import type { ProductsResponse } from './features/products/types'
+import { BrandsSection } from '../src/features/brands/components/BrandSection'
 
 const pageSize = 10
 
@@ -74,7 +75,7 @@ function App() {
             )
             : <p role="status">No hay productos para mostrar.</p>
         )}
-
+        <BrandsSection />
         <Pagination
           page={page}
           totalPages={totalPages}
